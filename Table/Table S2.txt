@@ -1,0 +1,42 @@
+Table S2 Abbreviation.	
+Term	Explanation
+AAAD	Aromatic amino acid decarboxylase
+Afmid	Arylformamidase
+CAT	Catalase
+Cdnf	Cerebral dopamine neurotrophic factor 
+CD86	Cluster of Differentiation 86
+Cldn2	Claudin-2
+Cldn3	Claudin-3
+DHE	Dihydroethidium
+EC	Enterochromatic cells
+FoxO1	Forkhead box protein O1
+Gja1	Gap Junction Protein Alpha 1
+GSH	Glutathione
+GSH-Px	Glutathione peroxidase
+GR	Glutathione-reductase
+Gst	Microsomal glutathione S-transferase 1 
+Gstp1	Glutathione S-transferase Pi 1
+HO-1	Heme Oxygenase-1
+Htr2b	Serotonin receptor 2B
+IDO	indoleamine-2,3-dioxygenase
+IFN-γ	Interferon gamma
+IL-12a	Interleukin-12 subunit alpha
+IL-1β	Interleukin-1 beta
+IL-6	Interleukin-6
+Keap1	Kelch-like ECH-associated protein 1
+Kmo	Kynurenine 3-monooxygenase
+Muc2	Mucin 2
+Nrf2	Nuclear factor erythroid 2-related factor 2
+Ntf5	Neurotrophin 5
+O2-	Superoxide Anion
+PLS-DA	Partial least squares discrimination analysis
+ROS	Reactive oxygen species
+SOD	Superoxide dismutase
+TDO	Tph-2,3-dioxygenase
+TGF-β	Transforming Growth Factor beta
+TNF-α	Tumor Necrosis Factor alpha
+TPH1/2	Tryptophan hydroxylase1/2
+Tph	Tryptophan
+VIP	Variable important project
+5-HIAA	5-hydroxyindoleacetic acid
+5-HT	Serotonin
